@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - Natalia Cáceres Silva</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #f3f0ff; /* Fondo suave morado */
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+      }
+    }
+
+    /* Estilo para las etiquetas (chips) de habilidades */
+    .skill-tag {
+      display: inline-block;
+      background-color: #ede9fe;
+      color: #5b21b6;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      margin: 4px;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+
+    .skill-tag:hover {
+      background-color: #c7d2fe;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body class="text-gray-800 flex justify-center py-10 px-4">
+  <!-- ===== CONTENEDOR DE UNA SOLA HOJA ===== -->
+  <div class="page bg-white shadow-xl rounded-2xl max-w-3xl w-full p-8 md:p-12 print:p-6">
+
+    <!-- ===== HEADER ===== -->
+    <header class="text-center border-b-4 border-purple-200 pb-6">
+      <img src="/usuario.png" alt="Foto de perfil de Natalia Cáceres Silva"
+           class="mx-auto rounded-full border-4 border-purple-200 shadow-md w-32 h-32 object-cover mb-4" />
+      <h1 class="text-3xl font-bold text-purple-700">Natalia Bristelia Cáceres Silva</h1>
+      <p class="text-lg text-purple-500 font-medium">Estudiante de Ingeniería en Informática</p>
+    </header>
+
+    <!-- ===== RESUMEN ===== -->
+    <section id="resumen" class="mt-8">
+      <h2 class="text-xl font-semibold text-purple-700 mb-2 border-b-2 border-purple-100 pb-1">Resumen Profesional</h2>
+      <p class="leading-relaxed">
+        Estudiante de Ingeniería en Informática en INACAP Renca, con formación técnica en administración y recursos humanos.
+        Posee habilidades analíticas, organizacionales y de liderazgo, junto con conocimientos en herramientas informáticas
+        y contables. Motivada por aplicar sus competencias en proyectos tecnológicos y de gestión que aporten valor a las organizaciones.
+      </p>
+    </section>
+
+    <!-- ===== EDUCACIÓN ===== -->
+    <section id="educacion" class="mt-8">
+      <h2 class="text-xl font-semibold text-purple-700 mb-2 border-b-2 border-purple-100 pb-1">Formación Académica</h2>
+      <ul class="space-y-3">
+        <li>
+          <h3 class="font-bold text-gray-800">INACAP Sede Renca</h3>
+          <p class="text-sm text-gray-600">Ingeniería en Informática (2022–2025)</p>
+          <p class="text-sm text-gray-500">Santiago, Chile</p>
+        </li>
+        <li>
+          <h3 class="font-bold text-gray-800">Colegio Politécnico Hija de Santa Ana</h3>
+          <p class="text-sm text-gray-600">Educación Media - Especialidad en Administración de Empresas, mención Recursos Humanos (2018–2021)</p>
+          <p class="text-sm text-gray-500">San Pablo #3850, Quinta Normal</p>
+        </li>
+        <li>
+          <h3 class="font-bold text-gray-800">Colegio Novo Mundo</h3>
+          <p class="text-sm text-gray-600">Educación Básica (2008–2017)</p>
+          <p class="text-sm text-gray-500">Av. Lo Cruzat #0125, Quilicura</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== PROYECTOS ===== -->
+    <section id="proyectos" class="mt-8">
+      <h2 class="text-xl font-semibold text-purple-700 mb-2 border-b-2 border-purple-100 pb-1">Proyectos</h2>
+      <ul class="space-y-3 text-gray-700">
+        <li>
+          <h3 class="font-bold text-gray-800">A2-R2 – Sistema de Prevención de Incendios Forestales (Proyecto de Título)</h3>
+          <p class="text-sm leading-relaxed">
+            Desarrollo de un prototipo basado en <strong>Arduino</strong> para la <strong>detección temprana de incendios forestales</strong>,
+            utilizando sensores de gases, temperatura y humedad. El sistema se complementa con una plataforma IoT que permite monitoreo en tiempo real,
+            aportando a la prevención y gestión de emergencias ambientales.
+          </p>
+          <p class="text-sm text-gray-600"><strong>Rol:</strong> Desarrolladora principal — Integración de sensores, análisis de datos y gestión de proyecto.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section id="habilidades" class="mt-8">
+      <h2 class="text-xl font-semibold text-purple-700 mb-4 border-b-2 border-purple-100 pb-1">Habilidades</h2>
+
+      <!-- HARD SKILLS -->
+      <div class="mb-4">
+        <h3 class="font-semibold text-purple-600 mb-2 text-lg flex items-center gap-2">
+          🧩 Habilidades Técnicas
+        </h3>
+        <div class="flex flex-wrap">
+          <span class="skill-tag">Microsoft Office (Excel, Word, PowerPoint)</span>
+          <span class="skill-tag">Moodle y plataformas virtuales</span>
+          <span class="skill-tag">Gestión documental</span>
+          <span class="skill-tag">Bases de datos básicas</span>
+          <span class="skill-tag">Google Workspace</span>
+          <span class="skill-tag">Arduino y sensores IoT</span>
+          <span class="skill-tag">Análisis de datos</span>
+        </div>
+      </div>
+
+      <!-- SOFT SKILLS -->
+      <div>
+        <h3 class="font-semibold text-purple-600 mb-2 text-lg flex items-center gap-2">
+          💎 Habilidades Blandas
+        </h3>
+        <div class="flex flex-wrap">
+          <span class="skill-tag">Organización y planificación</span>
+          <span class="skill-tag">Liderazgo</span>
+          <span class="skill-tag">Trabajo en equipo</span>
+          <span class="skill-tag">Manejo de equipo</span>
+          <span class="skill-tag">Cumplimiento de tiempos de entrega</span>
+          <span class="skill-tag">Adaptación a los cambios</span>
+          <span class="skill-tag">Comunicación efectiva</span>
+          <span class="skill-tag">Análisis y resolución de problemas</span>
+          <span class="skill-tag">Compromiso y perseverancia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="mt-8">
+      <h2 class="text-xl font-semibold text-purple-700 mb-2 border-b-2 border-purple-100 pb-1">Contacto</h2>
+      <ul class="space-y-1 text-gray-700">
+        <li><strong>Dirección:</strong> Av. Las Torres #103</li>
+        <li><strong>Teléfono:</strong> +56 9 6470 9084</li>
+        <li><strong>Email:</strong> <a href="mailto:bristelia29@gmail.com" class="text-purple-600 hover:underline">bristelia29@gmail.com</a></li>
+        <li><strong>LinkedIn:</strong> <a href="#" class="text-purple-600 hover:underline">linkedin.com/in/nataliacáceressilva</a></li>
+        <li><strong>Ubicación:</strong> Santiago, Chile</li>
+      </ul>
+
+      <div class="mt-6 text-center">
+        <button onclick="window.print()" class="bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-5 rounded-lg shadow">
+          📄 Descargar CV en PDF
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="text-center mt-10 text-gray-500 text-sm border-t border-purple-100 pt-4">
+      &copy; 2025 Natalia Cáceres Silva — Todos los derechos reservados
+    </footer>
+  </div>
+</body>
+</html>
